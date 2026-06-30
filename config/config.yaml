@@ -1,0 +1,35 @@
+# config.yaml
+# ------------------------------------------------------------------
+# Default configuration for the Selenium Automation Framework.
+# Edit values here instead of hard-coding them in scripts.
+# ------------------------------------------------------------------
+
+# Browser to use: "chrome" or "firefox"
+browser: chrome
+
+# Run the browser without a visible window (useful for CI)
+headless: false
+
+# Initial browser window size
+window_width: 1280
+window_height: 800
+
+# Implicit wait applied to all element lookups (seconds)
+implicit_wait_seconds: 5
+
+# Explicit wait used by page objects for conditional waits (seconds)
+explicit_wait_seconds: 10
+
+# Maximum time allowed for a page to finish loading (seconds)
+page_load_timeout_seconds: 30
+
+# Where screenshots and logs are written (relative to project root)
+screenshot_dir: screenshots
+log_dir: logs
+
+# Logging verbosity: DEBUG, INFO, WARNING, ERROR
+log_level: INFO
+
+# Optional: directory for browser file downloads.
+# Leave as null to use the browser's default download location.
+download_dir: null
